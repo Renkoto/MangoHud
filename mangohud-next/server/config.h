@@ -130,6 +130,7 @@ public:
         if (!inited || sig_changed(prev_sig, now)) {
             prev_sig = now;
             parse_table(config_path);
+            inited = true;
             return true;
         }
 
