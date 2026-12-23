@@ -176,7 +176,7 @@ public:
     std::vector<std::string> focused_seats;
     bool x11_focused = false;
     std::string wayland_display;
-    OutputMode output_mode = OutputMode::App;
+    OutputMode output_mode = OutputMode::Inject;
     std::unique_ptr<Renderer> renderer;
     std::shared_ptr<Wayland> wayland;
     IPCServer* ipc;
