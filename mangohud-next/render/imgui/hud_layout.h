@@ -1,6 +1,5 @@
 #pragma once
 
-#include <array>
 #include <memory>
 #include <optional>
 #include <string_view>
@@ -25,11 +24,11 @@ struct HudLayout;
 struct HudCellLayout {
     const Cell* cell = nullptr;
     ImRect bounds{0, 0, 0, 0};
+    ImRect border_bounds{0, 0, 0, 0};
     ImRect content{0, 0, 0, 0};
     std::vector<HudText> text;
     ImRect progress{0, 0, 0, 0};
     std::optional<ImRect> separator;
-    std::array<std::optional<ImRect>, BorderCount> borders;
     std::optional<HudText> separator_text;
     std::unique_ptr<HudLayout> nested;
 };
